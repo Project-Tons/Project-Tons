@@ -1,51 +1,27 @@
-<div align="center">
+# Jiro
 
-<img src="./assets/header.svg" width="100%" alt="Jiro — C#, .NET and WPF developer">
+**C# · .NET · WPF — Windows desktop developer**
 
-<br>
+Building clean, native-feeling Windows desktop software.
 
-<a href="https://github.com/Project-Tons/WallpaperTONS-App"><img src="https://img.shields.io/badge/WallpaperTONS-Source-161b22?style=flat-square&logo=github&logoColor=white" alt="WallpaperTONS source"></a>
-<a href="https://project-tons.free.nf/"><img src="https://img.shields.io/badge/WallpaperTONS-Website-512BD4?style=flat-square&logo=googlechrome&logoColor=white" alt="WallpaperTONS website"></a>
-<a href="https://github.com/Project-Tons/T.O.N.S_Workshop"><img src="https://img.shields.io/badge/T.O.N.S_Workshop-Source-161b22?style=flat-square&logo=github&logoColor=white" alt="Workshop source"></a>
-<a href="https://walltons.free.nf/"><img src="https://img.shields.io/badge/T.O.N.S_Workshop-Website-0078D6?style=flat-square&logo=googlechrome&logoColor=white" alt="Workshop website"></a>
-
-</div>
-
-<br>
+[![GitHub](https://img.shields.io/badge/GitHub-Project--Tons-5A6572?style=flat-square&logo=github&logoColor=white)](https://github.com/Project-Tons) [![WallpaperTONS site](https://img.shields.io/badge/WallpaperTONS-project--tons.free.nf-5A6572?style=flat-square&logo=globe&logoColor=white)](https://project-tons.free.nf/) [![T.O.N.S Workshop site](https://img.shields.io/badge/T.O.N.S_Workshop-walltons.free.nf-5A6572?style=flat-square&logo=globe&logoColor=white)](https://walltons.free.nf/)
 
 ## About
 
-I build Windows desktop software with **C#, .NET and WPF** — with a focus on custom XAML controls, smooth animations and clean MVVM architecture. I care about apps that feel native, fast and polished.
+I build Windows desktop apps with **C#, .NET and WPF** — custom XAML controls, smooth animations, clean MVVM.
+Both of my projects are free and open source (Apache-2.0).
+I care about apps that feel native, fast and polished.
 
 ## Projects
 
-<p align="center">
-  <a href="https://github.com/Project-Tons/WallpaperTONS-App"><img src="./assets/card-wallpapertons.svg" width="49%" alt="WallpaperTONS"></a>
-  <a href="https://github.com/Project-Tons/T.O.N.S_Workshop"><img src="./assets/card-workshop.svg" width="49%" alt="T.O.N.S Workshop"></a>
-</p>
+| Project | What it is |
+|---|---|
+| [WallpaperTONS-App](https://github.com/Project-Tons/WallpaperTONS-App) | Live wallpapers and taskbar customization for Windows desktop · [project-tons.free.nf](https://project-tons.free.nf/) |
+| [T.O.N.S_Workshop](https://github.com/Project-Tons/T.O.N.S_Workshop) | Resolves media URLs and downloads files with progress · [walltons.free.nf](https://walltons.free.nf/) |
 
 ## Stack
 
-<p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Tech stack">
-</p>
-
-## How I structure code
-
-```csharp
-public sealed partial class WallpaperViewModel : ObservableObject
-{
-    [ObservableProperty] private bool isTaskbarTransparent;
-    [ObservableProperty] private string status = "Ready";
-
-    [RelayCommand]
-    private async Task ApplyAsync(WallpaperItem item)
-    {
-        await _engine.SetLiveWallpaperAsync(item);
-        Status = "Applied";
-    }
-}
-```
+![C#](https://img.shields.io/badge/C%23-5A6572?style=flat-square) ![.NET](https://img.shields.io/badge/.NET-5A6572?style=flat-square) ![WPF](https://img.shields.io/badge/WPF-5A6572?style=flat-square) ![XAML](https://img.shields.io/badge/XAML-5A6572?style=flat-square) ![WinUI 3](https://img.shields.io/badge/WinUI%203-5A6572?style=flat-square) ![Git](https://img.shields.io/badge/Git-5A6572?style=flat-square)
 
 ## Currently
 
@@ -53,6 +29,4 @@ public sealed partial class WallpaperViewModel : ObservableObject
 - Exploring **WinUI 3** and advanced composition
 - Performance tuning for WPF rendering
 
-<br>
-
-<p align="center"><sub>Make it work, make it right, make it beautiful.</sub></p>
+*Make it work, make it right, make it beautiful.*
